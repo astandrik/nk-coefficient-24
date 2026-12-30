@@ -4,7 +4,7 @@
 
 Companion software for [Anton Standrik](https://orcid.org/0009-0004-3091-4951), *A universal coefficient of 24 for peak counts in adjacent NK landscapes with log-concave entries*.
 
-[Software DOI](https://doi.org/10.5281/zenodo.25789822) · [Reproduction](REPRODUCE.md) · [Contributions and rights](NOTICE.md) · [MIT license](LICENSE)
+[Preprint](https://www.alphaxiv.org/abs/2612.nk-coefficient-24) · [Article DOI](https://doi.org/10.83249/q379-f863) · [Software DOI](https://doi.org/10.5281/zenodo.25789822) · [Reproduction](REPRODUCE.md) · [Contributions and rights](NOTICE.md) · [MIT license](LICENSE)
 
 ## What the coefficient measures
 
