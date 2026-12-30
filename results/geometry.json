@@ -1,0 +1,126 @@
+[
+  {
+    "n": 4,
+    "r": 2,
+    "configurations": 128,
+    "full": 64,
+    "crossing": 0,
+    "wrapped": 16,
+    "arcs": 4,
+    "wrong_single_window": 96,
+    "pairs": [
+      16,
+      16
+    ]
+  },
+  {
+    "n": 6,
+    "r": 3,
+    "configurations": 1792,
+    "full": 1121,
+    "crossing": 207,
+    "wrapped": 288,
+    "arcs": 7,
+    "wrong_single_window": 1630,
+    "pairs": [
+      56,
+      52,
+      50
+    ]
+  },
+  {
+    "n": 7,
+    "r": 3,
+    "configurations": 7168,
+    "full": 3839,
+    "crossing": 1041,
+    "wrapped": 1668,
+    "arcs": 11,
+    "wrong_single_window": 6524,
+    "pairs": [
+      112,
+      104,
+      100
+    ]
+  },
+  {
+    "n": 8,
+    "r": 3,
+    "configurations": 28672,
+    "full": 12826,
+    "crossing": 5022,
+    "wrapped": 8698,
+    "arcs": 16,
+    "wrong_single_window": 26096,
+    "pairs": [
+      224,
+      208,
+      200
+    ]
+  },
+  {
+    "n": 8,
+    "r": 4,
+    "configurations": 22528,
+    "full": 13365,
+    "crossing": 6295,
+    "wrapped": 4744,
+    "arcs": 11,
+    "wrong_single_window": 21146,
+    "pairs": [
+      176,
+      152,
+      140,
+      130
+    ]
+  },
+  {
+    "n": 9,
+    "r": 4,
+    "configurations": 90112,
+    "full": 47750,
+    "crossing": 29542,
+    "wrapped": 24104,
+    "arcs": 16,
+    "wrong_single_window": 84932,
+    "pairs": [
+      352,
+      304,
+      280,
+      260
+    ]
+  },
+  {
+    "n": 10,
+    "r": 5,
+    "configurations": 262144,
+    "full": 130218,
+    "crossing": 116630,
+    "wrapped": 73296,
+    "arcs": 16,
+    "wrong_single_window": 245000,
+    "pairs": [
+      512,
+      416,
+      368,
+      328,
+      292
+    ]
+  },
+  {
+    "n": 11,
+    "r": 4,
+    "configurations": 1441792,
+    "full": 587324,
+    "crossing": 610192,
+    "wrapped": 542468,
+    "arcs": 29,
+    "wrong_single_window": 1360608,
+    "pairs": [
+      1408,
+      1216,
+      1120,
+      1040
+    ]
+  }
+]

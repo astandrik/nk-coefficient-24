@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>The universal coefficient 24 for adjacent NK peak counts</title>
+<style>
+:root{font:16px/1.55 system-ui,-apple-system,sans-serif;color:#172f45;background:#f3f6f5;--teal:#006d63;--orange:#a3481a;--line:#d5e1df;--soft:#486377}
+*{box-sizing:border-box}main{max-width:1040px;margin:0 auto;padding:36px 26px 50px}header,.top,.choices,.control,.pair{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);font-weight:650}header span:last-child{color:var(--soft);letter-spacing:.04em}h1{font:normal clamp(1.8rem,4.5vw,2.9rem)/1.09 Georgia,serif;letter-spacing:-.035em;margin:26px 0 14px}p{margin:0 0 14px}p.lead{max-width:80ch;color:var(--soft);margin-bottom:25px}.formula{font:1.07rem/1.4 Georgia,serif;white-space:normal}section{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px 25px;margin:18px 0}.top h2{margin:0;font-size:1.05rem;font-weight:660}.choices{gap:5px;padding:4px;background:#edf2f1;border-radius:10px}
+button{font:inherit;font-size:.92rem;background:transparent;border:1px solid transparent;border-radius:7px;padding:6px 11px;cursor:pointer;color:var(--soft);font-weight:570}button[aria-pressed=true]{background:#fff;border-color:var(--line);color:#173244}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #bc8a38;outline-offset:3px}button:disabled{opacity:.4;cursor:default}svg{width:100%;display:block;height:330px;margin:23px 0 3px;touch-action:pan-y}svg text{font:12px system-ui,sans-serif;fill:var(--soft)}.pair{align-items:stretch;gap:22px;margin-top:14px}.pair>div{flex:1;min-width:260px;padding:13px 0 5px;border-top:2px solid currentColor}.pair>div+div{border-top-style:dashed}
+.teal{color:var(--teal)}.orange{color:var(--orange)}.name{font-size:.97rem;font-weight:660;display:block}.big{font:normal clamp(1.95rem,4vw,2.55rem)/1.2 Georgia,serif;display:block;font-variant-numeric:tabular-nums;margin:4px 0 2px}.minor{color:var(--soft);font-size:.9rem;display:block;font-variant-numeric:tabular-nums}
+input[type=range]{flex:1;min-width:90px;height:35px;accent-color:var(--teal);cursor:pointer;margin:0 4px}.control{gap:8px;margin-top:4px;flex-wrap:nowrap}.control button{width:34px;height:34px;line-height:20px;font-size:1.2rem;padding:4px;border:1px solid var(--line);color:var(--teal)}label{font-weight:600;font-size:.92rem;font-variant-numeric:tabular-nums;min-width:85px}.examples{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:16px}.examples button{padding:4px 9px;background:#eef4f3;color:var(--teal);font-size:.83rem}.examples span{color:var(--soft);font-size:.83rem}
+#explanation{color:var(--soft);font-size:.93rem;margin:0}.key{font-weight:700}.muted{font-size:.88rem;color:var(--soft)}details{padding:14px 1px;border-top:1px solid var(--line)}summary{font-weight:630;cursor:pointer;margin-bottom:4px}details p{max-width:83ch;margin-top:12px}sup,sub{line-height:0}footer{font-size:.84rem;color:var(--soft);margin-top:25px}#delta{font-size:.95rem;padding:15px 0 0;margin-bottom:0}
+@media(max-width:650px){main{padding:20px 12px}section{padding:17px 13px}.pair{gap:12px}.pair>div{min-width:120px;flex-basis:100%}.pair .big{font-size:1.8rem}.minor,.name{font-size:.88rem}svg{height:260px}.control{gap:4px}.choices{width:100%;justify-content:space-evenly}.choices button{font-size:.85rem;flex:1;white-space:nowrap;padding:6px 7px}.control button{height:32px;width:32px}label{min-width:83px;font-size:.88rem}}
+@media print{body{background:white}main{padding:0}.control input,.control button,.examples{display:none}section{break-inside:avoid}details p{display:block}svg{height:280px}}
+.coef{margin:0 0 10px;font-size:1.16em}.sub{color:var(--soft);font-size:.94rem}.tileRow{display:flex;gap:2px;margin:18px 0 8px}.part{font-size:14px;font-weight:650;border-radius:5px;text-align:center;padding:12px 0;background:#006d63;color:white;min-width:12px}.part:nth-child(even){background:#244b75}.part:nth-child(odd):not(:first-child){background:#42688a}#weights .part.fade{background:#e2eaed;color:#3c5669}
+#reach{font-variant-numeric:tabular-nums;font-size:1rem;color:#006d63;font-weight:600}
+@media(max-width:460px){.part{font-size:12px}.tileRow{gap:1px}#delta{font-size:.91rem}}
+</style>
+</head>
+<body>
+<main>
+<header><span>Adjacent NK landscapes · Figures 1 and 3</span><span>Preprint · 30 December 2026</span></header>
+<h1>How often does the peak count reach its mean?</h1>
+<p class="lead">The coefficient is 24 for any common log-concave density. For the exceptional negative gamma family it is 6. Move the offset <i>d</i> to compare the limiting curves. An increase of one corresponds to adding one bit to the window at fixed ring size.</p>
+<section aria-labelledby="chart-title">
+<div class="top"><h2 id="chart-title">Probability of reaching the mean</h2>
+<div class="choices" role="group" aria-label="Vertical axis">
+<button id="probability" aria-pressed="true">Probability</button>
+<button id="overlap" aria-pressed="false">Overlap</button>
+</div></div>
+<div class="pair" aria-live="polite">
+<div class="teal"><span class="name">Log-concave entries</span><output class="big" id="lc">—</output><span id="lcdesc" class="minor"></span></div>
+<div class="orange"><span class="name">Negative Gamma(1/r, 1)</span><output class="big" id="ga">—</output><span id="gadesc" class="minor"></span></div>
+</div>
+<svg id="graph" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="chart-title explanation"></svg>
+<div class="control">
+<label for="shift"><i>d</i> = <output id="d">2.000</output></label>
+<button id="less" aria-label="Decrease the offset by one bit">−</button>
+<input id="shift" type="range" min="-4" max="12" step=".001" value="2" aria-label="Offset d in bits">
+<button id="more" aria-label="Increase the offset by one bit">+</button>
+</div>
+<div class="examples"><span>Offsets</span><button data-d="0">d = 0</button><button data-d="2">d = 2</button><button data-d="4">d = 4</button><button data-d="8">d = 8</button><button id="quarter" data-d="3.721">Probability ≈ 25%</button></div>
+<p id="delta"></p>
+<p id="explanation"></p>
+</section>
+<section aria-labelledby="part-title">
+<h2 class="coef" id="part-title">Where the 24 comes from</h2>
+<p class="sub">The span <i>h</i> measures the distance between the first and last tables supporting a term in the local second moment. The six segments below correspond to spans 0, 1, 2, 3, 4 and all spans from 5 onward.</p>
+<div class="tileRow" id="weights" role="img" aria-label="Leading contributions 8, 8, 4, 2, 1 and 1, adding up to 24."></div>
+<div class="control">
+<label for="h"><output id="maxH">h ≤ 1</output></label>
+<input id="h" type="range" min="0" max="5" step="1" value="1" aria-label="Largest table span included, last position includes every span">
+</div>
+<p id="reach" aria-live="polite"></p>
+<p class="sub">One table contributes 8, and all positive spans together contribute 16. In the negative gamma family each contribution is divided by four. These are the leading terms of the local increment in Proposition 9.1.</p>
+</section>
+<details open>
+<summary>How to locate the critical window</summary>
+<p>Let <i>N</i> be the number of sites on a binary ring and <i>r</i> = <i>K</i> + 1 the window length. Put ℓ = log₂ <i>N</i>. The curves refer to sequences of sizes for which</p>
+<p class="formula"><i>r</i> − ℓ + 3 log₂ ℓ − 2 log₂(ln ℓ) → <i>d</i>.</p>
+<p>The window length is an integer. The curves join limits from different sequences of sizes. They do not provide finite-size error bars.</p>
+</details>
+<details>
+<summary>How to read probability and overlap</summary>
+<p>Let <i>M</i> count strict one-bit local maxima, and put <i>T</i> = <i>M</i> / E<i>M</i>. The limiting distribution of ln <i>T</i> is normal with mean −<i>w</i>/2 and variance <i>w</i>, where <i>w</i> = <i>c</i> · 2<sup>−d</sup>. Φ is the standard normal cdf.</p>
+<p class="formula">P(<i>T</i> ≥ 1) → Φ(−√<i>w</i> / 2). &nbsp; E min(1, <i>T</i>) → 2 Φ(−√<i>w</i> / 2).</p>
+<p>The first quantity is the fraction of landscapes reaching their mean peak count. The overlap with the peak-weighted law adds to this probability the share of the mean coming from the other landscapes. Both contributions have the same limit.</p>
+</details>
+<details>
+<summary>Which entry laws are covered?</summary>
+<p>For a given size, every cell is independent and all cells have the same distribution. The log-concave class includes normal, uniform and exponential densities and may vary with the size. The other curve uses the negative of a gamma variable of shape 1/<i>r</i> and rate one. This density fails log-concavity when <i>r</i> &gt; 1.</p>
+<p>For general atomless entries Theorem 2.1 uses a local second-moment increment. The explicit coefficient 24 is asserted here for log-concave inputs.</p>
+</details>
+<footer>Companion to the preprint by Anton Standrik. The graphs use the analytic limits and are generated locally without network requests. Prepared with Codex and OpenResearch.</footer>
+<noscript>Use JavaScript to explore the curves. The formulas above apply independently of the plot.</noscript>
+</main>
+<script>
+"use strict";
+/* Integrate the normal half-line after factoring out exp(-x*x/2).
+   A 64-node Gauss rule on [0,12] keeps relative precision in the tail. */
+function gaussRule(n){
+  const pairs=[];
+  for(let i=0;i<n/2;i++){
+    let x=Math.cos(Math.PI*(i+.75)/(n+.5)), dp;
+    for(let k=0;k<20;k++){
+      let p=1,q=0;
+      for(let j=1;j<=n;j++){
+        const t=q;q=p;p=((2*j-1)*x*q-(j-1)*t)/j;
+      }
+      dp=n*(x*p-q)/(x*x-1);
+      const u=x-p/dp;
+      if(Math.abs(x-u)<2e-16)break;
+      x=u;
+    }
+    const w=12/((1-x*x)*dp*dp);
+    for(const t of [6*(1-x),6*(1+x)])pairs.push([t,w*Math.exp(-t*t/2)]);
+  }
+  return pairs;
+}
+const nodes=gaussRule(64);
+function probabilityAt(d,c){
+  const x=Math.sqrt(c*2**(-d))/2;
+  let area=0;
+  for(const [t,w] of nodes)area+=w*Math.exp(-x*t);
+  return area*Math.exp(-x*x/2)/Math.sqrt(2*Math.PI);
+}
+const byId=id=>document.getElementById(id);
+const slider=byId('shift'),graph=byId('graph');
+let factor=1, panelWidth=1, plotWidth=1, plotHeight=1;
+const fixed=(v,digits=2)=>v.toLocaleString('en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits});
+function percent(p){
+  if(p*100<.005)return (100*p).toExponential(2).replace('e-',' × 10⁻').replace(/(?<=⁻)\d+/,digits=>[...digits].map(n=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[Number(n)]).join(''))+' %';
+  return fixed(100*p)+'%';
+}
+function element(type,attrs,text){
+  const item=document.createElementNS('http://www.w3.org/2000/svg',type);
+  for(const [k,v] of Object.entries(attrs))item.setAttribute(k,v);
+  if(text!=null)item.textContent=text;
+  graph.appendChild(item);
+  return item;
+}
+const left=49,topPad=12;
+const xpos=d=>left+(d+4)*plotWidth/16;
+const ypos=p=>topPad+(1-2*p)*plotHeight;
+const series=[[24,'#006d63'],[6,'#a3481a']];
+let guide,markers;
+function draw(){
+  const rect=graph.getBoundingClientRect(),w=Math.max(210,rect.width),h=rect.height;
+  plotWidth=w-left-13; panelWidth=plotWidth;plotHeight=h-60;
+  graph.setAttribute('viewBox',[0,0,w,h].join(' '));graph.replaceChildren();
+  for(let i=0;i<=5;i++){
+    const y=ypos(i/10);
+    element('line',{x1:left,x2:w-13,y1:y,y2:y,stroke:i?'#dbe7e5':'#8da5ab'});
+    element('text',{x:left-9,y:y+4,'text-anchor':'end'},(10*i*factor)+'%');
+  }
+  for(let d=-4;d<=12;d+=w<390?4:2){
+    const x=xpos(d);
+    element('line',{x1:x,x2:x,y1:ypos(0),y2:ypos(0)+4,stroke:'#8da5ab'});
+    element('text',{x,y:ypos(0)+19,'text-anchor':'middle'},String(d).replace('-','−'));
+  }
+  element('text',{x:xpos(4),y:h-4,'text-anchor':'middle'},'Window offset d (bits)');
+  for(const [c,color] of series){
+    const path=[];
+    for(let i=0;i<=400;i++){
+      const d=-4+i/25;
+      path.push((i===0?'M':'L')+xpos(d).toFixed(3)+' '+ypos(probabilityAt(d,c)).toFixed(3));
+    }
+    element('path',{d:path.join(' '),fill:'none',stroke:color,'stroke-width':2.8,'stroke-linejoin':'round','stroke-dasharray':c===24?'none':'8 5'});
+  }
+  guide=element('line',{y1:topPad,y2:ypos(0),stroke:'#486377','stroke-dasharray':'3 4'});
+  markers=series.map(([,color])=>element('circle',{r:5.2,fill:color,stroke:'#fff','stroke-width':2.1}));
+  update();
+}
+function update(){
+  const d=Number(slider.value),x=xpos(d);
+  byId('d').textContent=fixed(d,3);
+  guide.setAttribute('x1',x);guide.setAttribute('x2',x);
+  for(let i=0;i<series.length;i++){
+    const id=i?'ga':'lc',c=series[i][0],p=probabilityAt(d,c);
+    byId(id).textContent=percent(p*factor);
+    byId(id+'desc').textContent='w = '+fixed(c*2**(-d),4)+'   ·   c = '+c;
+    markers[i].setAttribute('cx',x);
+    markers[i].setAttribute('cy',ypos(p));
+  }
+  byId('less').disabled=d<=-4;byId('more').disabled=d>=12;
+  byId('delta').textContent='The value '+percent(factor*probabilityAt(d,24))+' at d = '+fixed(d,3)+' for log-concave entries occurs at d = '+fixed(d-2,3)+' for the negative gamma family.';
+  slider.setAttribute('aria-valuetext',fixed(d,3)+' bits');
+}
+function mode(k){
+  factor=k;
+  byId('quarter').textContent=k===1?'Probability ≈ 25%':'Overlap ≈ 50%';
+  byId('probability').setAttribute('aria-pressed',String(k===1));
+  byId('overlap').setAttribute('aria-pressed',String(k===2));
+  byId('chart-title').textContent=k===1?'Probability of reaching the mean':'Overlap with the peak-weighted law';
+  byId('explanation').textContent=k===1?'The limiting probability tends to 50% as d increases.':'The limiting overlap is twice the probability of reaching the mean and tends to 100% as d increases.';
+  draw();
+}
+function setD(v){slider.value=Math.min(12,Math.max(-4,v)).toFixed(3);update()}
+slider.addEventListener('input',update);
+byId('less').onclick=()=>setD(Number(slider.value)-1);
+byId('more').onclick=()=>setD(Number(slider.value)+1);
+byId('probability').onclick=()=>mode(1);
+byId('overlap').onclick=()=>mode(2);
+for(const button of document.querySelectorAll('[data-d]'))button.onclick=()=>setD(Number(button.dataset.d));
+graph.addEventListener('click',e=>setD(-4+16*(e.clientX-graph.getBoundingClientRect().left-left)/panelWidth));
+window.addEventListener('resize',draw);
+window.addEventListener('beforeprint',draw);
+window.addEventListener('afterprint',draw);
+function spans(){
+  const h=Number(byId('h').value);
+  byId('maxH').textContent=h===5?'All spans':'h ≤ '+h;
+  byId('h').setAttribute('aria-valuetext',h===5?'All spans':'Up to span '+h);
+  const values=[8,8,4,2,1,1];
+  const row=byId('weights');row.replaceChildren();
+  for(const [i,v] of values.entries()){
+    const tile=document.createElement('div');tile.className=i<=h?'part':'part fade';
+    tile.style.flex=v+' 1 0';tile.textContent=v;row.appendChild(tile);
+  }
+  const mass=h===5?1:1-2**(1-h)/3;
+  byId('reach').textContent=Math.round(24*mass)+' of 24 ('+percent(mass)+') from '+(h===5?'all spans.':h===0?'individual tables.':'spans 0 through '+h+'.');
+}
+byId('h').addEventListener('input',spans);
+spans();
+mode(1);
+</script>
+</body></html>

@@ -1,0 +1,274 @@
+[
+  {
+    "r": 2,
+    "h": 0,
+    "adjacent": 4,
+    "distance2": 2,
+    "energy": 16,
+    "orientations": 2
+  },
+  {
+    "r": 2,
+    "h": 1,
+    "adjacent": 8,
+    "aligned": 8,
+    "distance2": 0,
+    "mixed_overlap": 16,
+    "energy": 64
+  },
+  {
+    "r": 3,
+    "h": 0,
+    "adjacent": 12,
+    "distance2": 12,
+    "energy": 48,
+    "orientations": 2
+  },
+  {
+    "r": 3,
+    "h": 1,
+    "adjacent": 32,
+    "aligned": 16,
+    "distance2": 16,
+    "mixed_overlap": 48,
+    "energy": 192
+  },
+  {
+    "r": 3,
+    "h": 2,
+    "adjacent": 32,
+    "aligned": 32,
+    "distance2": 0,
+    "mixed_overlap": 64,
+    "energy": 640
+  },
+  {
+    "r": 4,
+    "h": 0,
+    "adjacent": 32,
+    "distance2": 48,
+    "energy": 128,
+    "orientations": 2
+  },
+  {
+    "r": 4,
+    "h": 1,
+    "adjacent": 96,
+    "aligned": 32,
+    "distance2": 96,
+    "mixed_overlap": 128,
+    "energy": 512
+  },
+  {
+    "r": 4,
+    "h": 2,
+    "adjacent": 128,
+    "aligned": 64,
+    "distance2": 64,
+    "mixed_overlap": 192,
+    "energy": 1536
+  },
+  {
+    "r": 4,
+    "h": 3,
+    "adjacent": 128,
+    "aligned": 128,
+    "distance2": 0,
+    "mixed_overlap": 256,
+    "energy": 5120
+  },
+  {
+    "r": 5,
+    "h": 0,
+    "adjacent": 80,
+    "distance2": 160,
+    "energy": 320,
+    "orientations": 2
+  },
+  {
+    "r": 5,
+    "h": 1,
+    "adjacent": 256,
+    "aligned": 64,
+    "distance2": 384,
+    "mixed_overlap": 320,
+    "energy": 1280
+  },
+  {
+    "r": 5,
+    "h": 2,
+    "adjacent": 384,
+    "aligned": 128,
+    "distance2": 384,
+    "mixed_overlap": 512,
+    "energy": 3584
+  },
+  {
+    "r": 5,
+    "h": 3,
+    "adjacent": 512,
+    "aligned": 256,
+    "distance2": 256,
+    "mixed_overlap": 768,
+    "energy": 11264
+  },
+  {
+    "r": 5,
+    "h": 4,
+    "adjacent": 512,
+    "aligned": 512,
+    "distance2": 0,
+    "mixed_overlap": 1024,
+    "energy": 34816
+  },
+  {
+    "r": 6,
+    "h": 0,
+    "adjacent": 192,
+    "distance2": 480,
+    "energy": 768,
+    "orientations": 2
+  },
+  {
+    "r": 6,
+    "h": 1,
+    "adjacent": 640,
+    "aligned": 128,
+    "distance2": 1280,
+    "mixed_overlap": 768,
+    "energy": 3072
+  },
+  {
+    "r": 6,
+    "h": 2,
+    "adjacent": 1024,
+    "aligned": 256,
+    "distance2": 1536,
+    "mixed_overlap": 1280,
+    "energy": 8192
+  },
+  {
+    "r": 6,
+    "h": 3,
+    "adjacent": 1536,
+    "aligned": 512,
+    "distance2": 1536,
+    "mixed_overlap": 2048,
+    "energy": 24576
+  },
+  {
+    "r": 6,
+    "h": 4,
+    "adjacent": 2048,
+    "aligned": 1024,
+    "distance2": 1024,
+    "mixed_overlap": 3072,
+    "energy": 73728
+  },
+  {
+    "r": 6,
+    "h": 5,
+    "adjacent": 2048,
+    "aligned": 2048,
+    "distance2": 0,
+    "mixed_overlap": 4096,
+    "energy": 212992
+  },
+  {
+    "r": 7,
+    "h": 0,
+    "adjacent": 448,
+    "distance2": 1344,
+    "energy": 1792,
+    "orientations": 2
+  },
+  {
+    "r": 7,
+    "h": 1,
+    "adjacent": 1536,
+    "aligned": 256,
+    "distance2": 3840,
+    "mixed_overlap": 1792,
+    "energy": 7168
+  },
+  {
+    "r": 7,
+    "h": 2,
+    "adjacent": 2560,
+    "aligned": 512,
+    "distance2": 5120,
+    "mixed_overlap": 3072,
+    "energy": 18432
+  },
+  {
+    "r": 7,
+    "h": 3,
+    "adjacent": 4096,
+    "aligned": 1024,
+    "distance2": 6144,
+    "mixed_overlap": 5120,
+    "energy": 53248
+  },
+  {
+    "r": 7,
+    "h": 4,
+    "adjacent": 6144,
+    "aligned": 2048,
+    "distance2": 6144,
+    "mixed_overlap": 8192,
+    "energy": 155648
+  },
+  {
+    "r": 7,
+    "h": 5,
+    "adjacent": 8192,
+    "aligned": 4096,
+    "distance2": 4096,
+    "mixed_overlap": 12288,
+    "energy": 442368
+  },
+  {
+    "r": 8,
+    "h": 0,
+    "adjacent": 1024,
+    "distance2": 3584,
+    "energy": 4096,
+    "orientations": 2
+  },
+  {
+    "r": 8,
+    "h": 1,
+    "adjacent": 3584,
+    "aligned": 512,
+    "distance2": 10752,
+    "mixed_overlap": 4096,
+    "energy": 16384
+  },
+  {
+    "r": 8,
+    "h": 2,
+    "adjacent": 6144,
+    "aligned": 1024,
+    "distance2": 15360,
+    "mixed_overlap": 7168,
+    "energy": 40960
+  },
+  {
+    "r": 8,
+    "h": 3,
+    "adjacent": 10240,
+    "aligned": 2048,
+    "distance2": 20480,
+    "mixed_overlap": 12288,
+    "energy": 114688
+  },
+  {
+    "r": 8,
+    "h": 4,
+    "adjacent": 16384,
+    "aligned": 4096,
+    "distance2": 24576,
+    "mixed_overlap": 20480,
+    "energy": 327680
+  }
+]

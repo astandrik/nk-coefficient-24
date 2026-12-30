@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this release for the finite checks and the companion paper for its analytical results."
+type: software
+title: "Finite checks for the coefficient 24 in adjacent NK landscapes with log-concave entries"
+authors:
+  - family-names: Standrik
+    given-names: Anton
+    orcid: "https://orcid.org/0009-0004-3091-4951"
+version: "1.0.0"
+date-released: "2026-12-30"
+repository-code: "https://github.com/astandrik/nk-coefficient-24"
+license: MIT
+doi: "10.5281/zenodo.25789822"
+keywords:
+  - adjacent NK model
+  - random fitness landscapes
+  - peak counts
+  - log-concavity
+  - exact arithmetic

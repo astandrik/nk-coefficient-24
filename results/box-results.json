@@ -1,0 +1,158 @@
+[
+  {
+    "case": [
+      2,
+      1,
+      1
+    ],
+    "identities": 4,
+    "minimum_ratio": "227843/17078",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      2,
+      1,
+      2
+    ],
+    "identities": 4,
+    "minimum_ratio": "76636/5641",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      2,
+      3,
+      1
+    ],
+    "identities": 4,
+    "minimum_ratio": "584521/42298",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      2,
+      2,
+      3
+    ],
+    "identities": 4,
+    "minimum_ratio": "73472/5315",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      3,
+      1,
+      1
+    ],
+    "identities": 4,
+    "minimum_ratio": "364217/26459",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      3,
+      1,
+      2
+    ],
+    "identities": 4,
+    "minimum_ratio": "1616090/113609",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      3,
+      3,
+      1
+    ],
+    "identities": 4,
+    "minimum_ratio": "513919/35218",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      3,
+      2,
+      3
+    ],
+    "identities": 4,
+    "minimum_ratio": "716594/48677",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      4,
+      1,
+      1
+    ],
+    "identities": 4,
+    "minimum_ratio": "14777056/1025643",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      4,
+      1,
+      2
+    ],
+    "identities": 4,
+    "minimum_ratio": "43473520/2879589",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      4,
+      3,
+      1
+    ],
+    "identities": 4,
+    "minimum_ratio": "34640180/2227233",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  },
+  {
+    "case": [
+      4,
+      2,
+      3
+    ],
+    "identities": 4,
+    "minimum_ratio": "66546624/4176655",
+    "failed_wrong_drift": 4,
+    "failed_without_mixed": 4,
+    "failed_without_curvature": 4,
+    "failed_free_boundary": 1
+  }
+]

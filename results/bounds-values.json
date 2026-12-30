@@ -1,0 +1,17 @@
+{
+  "edge": {
+    "displacement_bounds": 3969,
+    "endpoint_cases": 144
+  },
+  "projection": {
+    "max_d_times_error": "65/132",
+    "partitions": 2210,
+    "restricted_rows": 193830,
+    "unordered_residues": "1/4"
+  },
+  "signs": {
+    "cubic_cases": 70,
+    "slope_cases": 350,
+    "uniform_linear": "-6/5"
+  }
+}
